@@ -1,1 +1,1 @@
-# Plugin-mini-cit-MC
+# Plugin-mini-cite-MC
